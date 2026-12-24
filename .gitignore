@@ -1,0 +1,23 @@
+# Python venv (leftover, not used by this project)
+venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# 压缩中间产物（含照片内容，绝不能提交）
+images-compressed/
+images-hires/
+
+# Personal photos — keep the folder, ignore its contents
+# 原始照片不提交；只提交加密后的 private.enc
+images/*
+!images/.gitkeep
+!images/manifest.example.json
+!images/private.enc
